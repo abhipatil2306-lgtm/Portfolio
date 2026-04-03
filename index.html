@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Abhishek Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(to right,#141e30,#243b55);
+color:white;
+}
+
+/* NAVBAR */
+nav{
+background:#000;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+nav a:hover{
+color:cyan;
+}
+
+/* HERO */
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+.hero h1{
+font-size:50px;
+}
+.hero p{
+margin-top:10px;
+font-size:20px;
+}
+.hero button{
+padding:12px 25px;
+margin-top:20px;
+background:cyan;
+border:none;
+cursor:pointer;
+}
+
+/* SECTION */
+.section{
+padding:60px 10%;
+text-align:center;
+}
+.section:nth-child(even){
+background:#1c1c1c;
+}
+
+/* SKILLS */
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:space-around;
+}
+.skill{
+background:#000;
+padding:20px;
+margin:10px;
+width:22%;
+border-radius:10px;
+}
+
+/* PROJECTS */
+.projects{
+display:flex;
+flex-wrap:wrap;
+justify-content:space-around;
+}
+.project{
+background:#000;
+padding:20px;
+margin:10px;
+width:30%;
+border-radius:10px;
+}
+
+/* FORM */
+form{
+background:#000;
+padding:20px;
+border-radius:10px;
+}
+input, textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+button{
+background:cyan;
+color:black;
+padding:10px;
+border:none;
+cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+background:#000;
+text-align:center;
+padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.skill, .project{
+width:100%;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<div>
+<h1>Abhishek Jadhav</h1>
+<p>Web Developer | Student</p>
+<button onclick="scrollToContact()">Contact Me</button>
+</div>
+</div>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+<h2>About Me</h2>
+<p>I am Abhishek Jadhav, a student and beginner web developer. I am learning HTML, CSS, and JavaScript to build modern websites.</p>
+</div>
+
+<!-- SKILLS -->
+<div class="section" id="skills">
+<h2>My Skills</h2>
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Basic Python</div>
+</div>
+</div>
+
+<!-- PROJECTS -->
+<div class="section" id="projects">
+<h2>My Projects</h2>
+<div class="projects">
+<div class="project">Hotel Website</div>
+<div class="project">Gym Website</div>
+<div class="project">Portfolio Website</div>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+<h2>Contact Me</h2>
+<form onsubmit="sendMessage(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="email" id="email" placeholder="Email" required>
+<textarea placeholder="Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<p>Email: abhipatil2306@gmail.com</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Abhishek Jadhav | Portfolio
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function scrollToContact(){
+document.getElementById("contact").scrollIntoView();
+}
+
+function sendMessage(e){
+e.preventDefault();
+
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+
+alert("Message Sent!\nName: "+name+"\nEmail: "+email);
+}
+</script>
+
+</body>
+</html>
